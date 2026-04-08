@@ -1,0 +1,2 @@
+# Core dependencies - install with --break-system-packages if needed
+# or use system packages: python3-requests python3-psutil
